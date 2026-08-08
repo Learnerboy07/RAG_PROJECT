@@ -1,0 +1,562 @@
+📘 Data Science Notes
+1. What is Data Science?
+
+Data Science is the process of collecting, cleaning, analyzing, visualizing, and modeling data to extract meaningful insights and support decision-making.
+
+Components of Data Science
+Mathematics
+Statistics
+Programming (Python/R)
+Machine Learning
+Data Visualization
+Domain Knowledge
+2. Data Science Life Cycle
+Business Problem
+       ↓
+Data Collection
+       ↓
+Data Cleaning
+       ↓
+Exploratory Data Analysis (EDA)
+       ↓
+Feature Engineering
+       ↓
+Model Building
+       ↓
+Model Evaluation
+       ↓
+Deployment
+       ↓
+Monitoring
+3. Types of Data
+Structured Data
+Stored in tables
+SQL databases
+
+Example
+
+Name   Age
+John   25
+Alex   30
+Unstructured Data
+Images
+Videos
+Audio
+Text
+Semi-Structured Data
+JSON
+XML
+4. Data Collection
+
+Sources
+
+Excel
+CSV
+SQL Database
+APIs
+Web Scraping
+Cloud Storage
+
+Libraries
+
+pandas
+requests
+beautifulsoup4
+sqlalchemy
+5. Data Cleaning
+
+Tasks
+
+Remove duplicates
+Handle missing values
+Fix data types
+Remove unnecessary columns
+Standardize text
+Handle outliers
+
+Functions
+
+df.info()
+
+df.describe()
+
+df.isnull().sum()
+
+df.drop_duplicates()
+
+df.fillna()
+
+df.drop()
+6. Exploratory Data Analysis (EDA)
+
+Purpose
+
+Understand the dataset before building a model.
+
+Steps
+
+Distribution
+Correlation
+Outliers
+Missing values
+Relationships
+
+Libraries
+
+Pandas
+
+Matplotlib
+
+Seaborn
+
+Plotly
+
+Charts
+
+Histogram
+Box Plot
+Scatter Plot
+Count Plot
+Heatmap
+Pair Plot
+7. Statistics
+Mean
+
+Average value
+
+Median
+
+Middle value
+
+Mode
+
+Most frequent value
+
+Variance
+
+Measures spread.
+
+Standard Deviation
+
+Square root of variance.
+
+Correlation
++1  Perfect Positive
+
+0   No Relation
+
+-1  Perfect Negative
+8. Probability
+
+Important Topics
+
+Conditional Probability
+Bayes Theorem
+Normal Distribution
+Binomial Distribution
+9. Feature Engineering
+
+Methods
+
+Label Encoding
+One Hot Encoding
+Scaling
+Normalization
+Feature Extraction
+Feature Selection
+10. Data Scaling
+StandardScaler
+
+Mean = 0
+
+Standard Deviation = 1
+
+MinMaxScaler
+
+Range
+
+0 → 1
+RobustScaler
+
+Works well with outliers.
+
+11. Feature Selection
+
+Methods
+
+Correlation
+Chi Square
+Mutual Information
+Recursive Feature Elimination (RFE)
+Sequential Feature Selection
+Random Forest Importance
+12. Machine Learning
+
+Machine Learning is a subset of AI where machines learn from data.
+
+Types
+Supervised Learning
+
+Data has labels.
+
+Examples
+
+House Price Prediction
+Spam Detection
+
+Algorithms
+
+Linear Regression
+Logistic Regression
+SVM
+Decision Tree
+Random Forest
+XGBoost
+Unsupervised Learning
+
+No labels.
+
+Algorithms
+
+KMeans
+DBSCAN
+Hierarchical Clustering
+PCA
+Reinforcement Learning
+
+Agent learns by rewards.
+
+Examples
+
+Robotics
+Self Driving Cars
+Games
+13. Regression
+
+Used for continuous output.
+
+Examples
+
+House Price
+Salary Prediction
+
+Algorithms
+
+Linear Regression
+Random Forest Regressor
+XGBoost Regressor
+
+Evaluation
+
+MAE
+
+MSE
+
+RMSE
+
+R²
+
+Adjusted R²
+14. Classification
+
+Used for categorical output.
+
+Examples
+
+Spam Detection
+Disease Prediction
+
+Algorithms
+
+Logistic Regression
+KNN
+SVM
+Random Forest
+XGBoost
+Naive Bayes
+
+Metrics
+
+Accuracy
+
+Precision
+
+Recall
+
+F1 Score
+
+ROC AUC
+15. Confusion Matrix
+              Predicted
+
+            Yes     No
+
+Actual Yes   TP      FN
+
+Actual No    FP      TN
+16. Overfitting vs Underfitting
+Overfitting
+High training accuracy
+Low testing accuracy
+
+Solution
+
+Cross Validation
+Regularization
+More Data
+Underfitting
+Low training accuracy
+Low testing accuracy
+
+Solution
+
+Better Features
+Complex Model
+17. Cross Validation
+
+Common
+
+5 Fold
+
+10 Fold
+
+Purpose
+
+Reduce overfitting.
+
+18. Ensemble Learning
+
+Algorithms
+
+Random Forest
+Bagging
+Boosting
+AdaBoost
+Gradient Boosting
+XGBoost
+LightGBM
+CatBoost
+19. Deep Learning
+
+Uses Neural Networks.
+
+Libraries
+
+TensorFlow
+PyTorch
+Keras
+
+Layers
+
+Input
+
+↓
+
+Hidden
+
+↓
+
+Output
+20. NLP
+
+Natural Language Processing
+
+Applications
+
+Chatbots
+Translation
+Sentiment Analysis
+Text Classification
+
+Libraries
+
+NLTK
+
+spaCy
+
+Transformers
+
+Hugging Face
+21. Generative AI
+
+Models
+
+GPT
+Mistral
+Llama
+Claude
+Gemini
+
+Applications
+
+Chatbots
+Content Generation
+Code Generation
+Document Q&A
+22. RAG (Retrieval-Augmented Generation)
+
+Workflow
+
+User Query
+      ↓
+Embedding Model
+      ↓
+Vector Database
+      ↓
+Retriever
+      ↓
+LLM
+      ↓
+Answer
+
+Vector Databases
+
+FAISS
+ChromaDB
+Pinecone
+Weaviate
+
+Embedding Models
+
+OpenAI
+HuggingFace
+Mistral
+BGE
+Sentence Transformers
+23. SQL for Data Science
+
+Commands
+
+SELECT
+
+WHERE
+
+GROUP BY
+
+ORDER BY
+
+HAVING
+
+JOIN
+
+UNION
+24. Python Libraries
+NumPy
+
+Pandas
+
+Matplotlib
+
+Seaborn
+
+Scikit-learn
+
+TensorFlow
+
+PyTorch
+
+Statsmodels
+
+OpenCV
+
+NLTK
+
+spaCy
+
+LangChain
+
+FAISS
+
+ChromaDB
+25. Data Visualization
+
+Libraries
+
+Matplotlib
+
+Seaborn
+
+Plotly
+
+Power BI
+
+Tableau
+26. Deployment
+
+Tools
+
+Streamlit
+Flask
+FastAPI
+Docker
+AWS
+Azure
+GCP
+27. MLOps
+
+Concepts
+
+Git
+Docker
+CI/CD
+Model Monitoring
+MLflow
+DVC
+Kubernetes
+28. Common Interview Questions
+What is Data Science?
+Difference between AI, ML, and DL?
+Explain EDA.
+What is Feature Engineering?
+Difference between Regression and Classification?
+Explain Bias and Variance.
+What is Cross Validation?
+What is Random Forest?
+Explain XGBoost.
+What is RAG?
+What is Vector Database?
+Explain Embeddings.
+Difference between FAISS and ChromaDB?
+Explain Precision and Recall.
+Difference between Bagging and Boosting.
+29. Data Science Project Workflow
+Problem Statement
+        ↓
+Collect Data
+        ↓
+Clean Data
+        ↓
+EDA
+        ↓
+Feature Engineering
+        ↓
+Train Test Split
+        ↓
+Model Training
+        ↓
+Hyperparameter Tuning
+        ↓
+Model Evaluation
+        ↓
+Deployment
+        ↓
+Monitoring
+30. Essential Skills for a Data Scientist
+Python Programming
+SQL
+Statistics
+Probability
+Data Cleaning
+EDA
+Machine Learning
+Deep Learning
+NLP
+Generative AI
+LangChain
+RAG
+Vector Databases
+Streamlit
+Git & GitHub
+Docker
+Cloud Platforms
+Communication & Business Understanding
